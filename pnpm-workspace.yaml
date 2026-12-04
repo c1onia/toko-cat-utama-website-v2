@@ -1,3 +1,8 @@
 allowBuilds:
   sharp: true
   unrs-resolver: true
+
+# Keep Babel's transitive browser data packages outside vulnerable ranges.
+overrides:
+  'browserslist@<4.28.7': '^4.28.7'
+  'baseline-browser-mapping@<2.11.0': '^2.11.0'
