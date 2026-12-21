@@ -7,6 +7,9 @@ overrides:
   'browserslist@<4.28.7': '^4.28.7'
   'baseline-browser-mapping@<2.11.0': '^2.11.0'
   # Fix the flatted parser advisories reported by Hostinger.
-  'flatted@<3.5.0': '3.5.0'
+  'flatted@<3.6.1': '3.6.1'
   # Patch the vulnerable semver 6 release retained by Babel's peer dependencies.
   'semver@>=6.0.0 <6.3.2': '6.3.2'
+
+  # Patch the js-yaml resource-consumption advisory reported by Hostinger.
+  'js-yaml@>=4.0.0 <4.3.3': '4.3.3'
