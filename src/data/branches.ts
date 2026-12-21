@@ -10,7 +10,7 @@ const branchEntries: BranchEntry[] = [
     slug: "mataram",
     name: "Mataram",
     city: "Semarang",
-    address: "JL MT Haryono 784-786, Sebrang ACA Asuransi",
+    address: "Jl. MT. Haryono No.521",
     phone: "0815-7554-2299",
     whatsapp: "0812-6692-5000",
     googleMaps: "https://maps.app.goo.gl/3yThpneJuXH96nkTA",
